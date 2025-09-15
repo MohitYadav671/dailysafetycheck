@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.js": "/dailysafetycheck/static/js/main.c84f4a70.js",
+    "static/js/453.1a33448e.chunk.js": "/dailysafetycheck/static/js/453.1a33448e.chunk.js",
+    "static/media/background.png": "/dailysafetycheck/static/media/background.d365e6988553dc15cfc2.png",
+    "static/media/logo.png": "/dailysafetycheck/static/media/logo.f289fc9e3d36ee5c564b.png",
+    "index.html": "/dailysafetycheck/index.html",
+    "main.c84f4a70.js.map": "/dailysafetycheck/static/js/main.c84f4a70.js.map",
+    "453.1a33448e.chunk.js.map": "/dailysafetycheck/static/js/453.1a33448e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.c84f4a70.js"
+  ]
+}
